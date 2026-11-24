@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SalesforceTestNG">    
+    <test name="DeepaTestset">
+    	<groups>
+    	<run>
+    		<include name ="smoke"></include>
+    		<include name="regression"/>
+    		<exclude name="errorMsg"></exclude>
+    	</run>
+    	</groups>
+        <classes>
+            <!-- Replace 'com.example.tests' with your actual package name -->
+            <class name="com.training.tests.SFDCLoginTest" /> 
+            <class name="com.training.tests.UserMenuTest" />          
+        </classes>
+    </test>   
+    
+</suite>

@@ -9,11 +9,14 @@ import org.testng.Assert;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
 import com.training.base.BaseTest;
 import com.training.pages.UserMenuPage;
 
 public class UserMenuTest extends BaseTest {
 	UserMenuPage userMenuPage;
+	SoftAssert softAssert=new SoftAssert();
 	
 	@BeforeMethod(alwaysRun=true)
 	public void loadAndLoginApplication() {
@@ -42,13 +45,13 @@ public class UserMenuTest extends BaseTest {
 		String lastname="QA";
 		String actualEditedName=userMenuPage.editAboutTab(lastname);
 		String expectedUserName=userMenuPage.getUserProfileName();
-		Assert.assertTrue(actualEditedName.equals(expectedUserName),"User name is not as excpected" );
+		softAssert.assertTrue(actualEditedName.equals(expectedUserName),"User name is not as excpected" );
 		String postedContent=userMenuPage.clickOnPostComment();
-		Assert.assertTrue(postedContent.equals("Posting text through TestNG automation framework."), "Post is not successful");
+		softAssert.assertTrue(postedContent.equals("Posting text through TestNG automation framework."), "Post is not successful");
 		Boolean uploaded=userMenuPage.uploadFile();
-		Assert.assertTrue(uploaded, "File is not uploaded");
+		softAssert.assertTrue(uploaded, "File is not uploaded");
 		userMenuPage.uploadPhoto();
-		System.out.println("TC06 is Passed");
+		softAssert.assertAll("TC06 is Failed");		
 		methodName=Thread.currentThread().getStackTrace()[1].getMethodName();
 		screenshot.captureScreenshots(driver, methodName);
 	}
@@ -62,20 +65,20 @@ public class UserMenuTest extends BaseTest {
 		userMenuPage.clickOnMySettings();
 		userMenuPage.downloadLoginHistory();
 		tabName=userMenuPage.displayAndLayout();
-		Assert.assertTrue(tabName.equalsIgnoreCase("Report"), "Reports is not added in Selected Tabs list");
+		softAssert.assertTrue(tabName.equalsIgnoreCase("Report"), "Reports is not added in Selected Tabs list");
 		tabName=userMenuPage.verifySalesChatter();
-		Assert.assertTrue(tabName.equals("Reports"), "Reports tab is not present in SalesforceChatter page");
+		softAssert.assertTrue(tabName.equals("Reports"), "Reports tab is not present in SalesforceChatter page");
 		tabName=userMenuPage.verifySales();
-		Assert.assertTrue(tabName.equals("Reports"), "Reports tab is not present in Sales page");
+		softAssert.assertTrue(tabName.equals("Reports"), "Reports tab is not present in Sales page");
 		tabName=userMenuPage.verifyMarketing();
-		Assert.assertTrue(tabName.equals("Reports"), "Reports tab is not present in Marketing page");
+		softAssert.assertTrue(tabName.equals("Reports"), "Reports tab is not present in Marketing page");
 		tabName=userMenuPage.verifyContent();
 		//Assert.assertTrue(tabName.equals("Reports"), "Reports tab is not present in Content page");
 		userMenuPage.clickOnUserMenuDropdown();
 		userMenuPage.clickOnMySettings();
 		userMenuPage.clickOnEmailSettings();
 		userMenuPage.clickOnCalendersAndReminders();
-		System.out.println("TC07 Passed");
+		softAssert.assertAll();		
 		methodName=Thread.currentThread().getStackTrace()[1].getMethodName();
 		screenshot.captureScreenshots(driver, methodName);
 	}	

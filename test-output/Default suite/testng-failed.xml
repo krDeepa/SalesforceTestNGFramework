@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.training.tests.CreateAccountTest">
+      <class name="com.training.tests.ContactsTest">
         <methods>
-          <include name="TC14_accountReport"/>
-          <include name="teardown"/>
+          <include name="TC27_recentlyCreated"/>
           <include name="loadAndLoginApplication"/>
+          <include name="teardown"/>
         </methods>
-      </class> <!-- com.training.tests.CreateAccountTest -->
+      </class> <!-- com.training.tests.ContactsTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

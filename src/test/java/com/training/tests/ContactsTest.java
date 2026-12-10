@@ -13,7 +13,7 @@ import com.training.utilities.Screenshots;
 public class ContactsTest extends BaseTest{
 	
 	ContactsPage contactsPage;	
-	String contactLastName="dkr"+System.currentTimeMillis();
+	String contactLastName="dkr";
 	@BeforeMethod(alwaysRun=true)
 	public void loadAndLoginApplication() {
 		driver=launchApplication();						

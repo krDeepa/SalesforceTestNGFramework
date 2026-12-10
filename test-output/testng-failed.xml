@@ -1,22 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [SalesforceTestNG]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="DeepaTestset(failed)">
-    <groups>
-      <run>
-        <include name="smoke"/>
-        <include name="regression"/>
-        <exclude name="errorMsg"/>
-      </run>
-    </groups>
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.training.tests.UserMenuTest">
+      <class name="com.training.tests.ContactsTest">
         <methods>
-          <include name="TC34_editLastName"/>
-          <include name="teardown"/>
+          <include name="TC27_recentlyCreated"/>
           <include name="loadAndLoginApplication"/>
+          <include name="teardown"/>
         </methods>
-      </class> <!-- com.training.tests.UserMenuTest -->
+      </class> <!-- com.training.tests.ContactsTest -->
     </classes>
-  </test> <!-- DeepaTestset(failed) -->
-</suite> <!-- Failed suite [SalesforceTestNG] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

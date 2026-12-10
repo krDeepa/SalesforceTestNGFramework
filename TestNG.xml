@@ -7,12 +7,12 @@
     <test name="DeepaTestset">    	
         <classes>
             <!-- class name must be packagename.classname (DO NOT MENTION .java) -->
-            <!--<class name="com.training.tests.SFDCLoginTest" />--> 
-           <!-- <class name="com.training.tests.UserMenuTest" />  -->     
-           <!--<class name="com.training.tests.ContactsTest" /> -->
-           <!-- <class name="com.training.tests.CreateAccountTest"/>-->           
-            <!--<class name="com.training.tests.CreateOptyTest" />-->
-            <!-- <class name="com.training.tests.LeadsTest" />-->
+            <class name="com.training.tests.SFDCLoginTest" />
+            <class name="com.training.tests.UserMenuTest" />      
+           <class name="com.training.tests.ContactsTest" /> 
+           <class name="com.training.tests.CreateAccountTest"/>        
+            <class name="com.training.tests.CreateOptyTest" />
+            <class name="com.training.tests.LeadsTest" />
              <class name="com.training.tests.RandomScenariosTest" />
         </classes>
     </test>   

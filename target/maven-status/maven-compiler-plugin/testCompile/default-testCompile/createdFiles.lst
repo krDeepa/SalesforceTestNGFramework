@@ -1,0 +1,14 @@
+com\training\tests\RandomScenariosTest.class
+com\training\tests\UserMenuTest.class
+com\training\tests\LeadsTest.class
+com\training\tests\CreateAccountTest.class
+com\training\pages\SFDCLoginPage.class
+com\training\tests\CreateOptyTest.class
+com\training\pages\LeadsPage.class
+com\training\pages\CreateOptyPage.class
+com\training\pages\CreateAccountPage.class
+com\training\tests\ContactsTest.class
+com\training\pages\ContactsPage.class
+com\training\pages\RandomScenariosPage.class
+com\training\tests\SFDCLoginTest.class
+com\training\pages\UserMenuPage.class

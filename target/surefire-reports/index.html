@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 6 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-SalesforceTestNG" class="navigator-link">
+              <span class="suite-name border-failed">SalesforceTestNG</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-SalesforceTestNG" class="navigator-link ">
+                    <span>C:\Users\dkrde\eclipse-workspace-202609New\SalesforceTestNGFramework\TestNG.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-SalesforceTestNG" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-SalesforceTestNG" class="navigator-link ">
+                    <span>3 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-SalesforceTestNG" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-SalesforceTestNG" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-SalesforceTestNG" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-SalesforceTestNG" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">37 methods, 6 failed,   31 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-SalesforceTestNG" class="hide-methods failed suite-SalesforceTestNG"> (hide)</a> <!-- hide-methods failed suite-SalesforceTestNG -->
+                      <a href="#" panel-name="suite-SalesforceTestNG" class="show-methods failed suite-SalesforceTestNG"> (show)</a> <!-- show-methods failed suite-SalesforceTestNG -->
+                    </span>
+                    <div class="method-list-content failed suite-SalesforceTestNG">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.LeadsTest" class="method navigator-link" hash-for-method="TC22_leadsDefaultView">TC22_leadsDefaultView</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.SFDCLoginTest" class="method navigator-link" hash-for-method="TC2_ValidLogin">TC2_ValidLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.SFDCLoginTest" class="method navigator-link" hash-for-method="TC3_CheckWithRemMe">TC3_CheckWithRemMe</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.UserMenuTest" class="method navigator-link" hash-for-method="TC6_myProfile">TC6_myProfile</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.UserMenuTest" class="method navigator-link" hash-for-method="TC7_mySettings">TC7_mySettings</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.UserMenuTest" class="method navigator-link" hash-for-method="TC8_developersConsole">TC8_developersConsole</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-SalesforceTestNG -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-SalesforceTestNG" class="hide-methods passed suite-SalesforceTestNG"> (hide)</a> <!-- hide-methods passed suite-SalesforceTestNG -->
+                      <a href="#" panel-name="suite-SalesforceTestNG" class="show-methods passed suite-SalesforceTestNG"> (show)</a> <!-- show-methods passed suite-SalesforceTestNG -->
+                    </span>
+                    <div class="method-list-content passed suite-SalesforceTestNG">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateAccountTest" class="method navigator-link" hash-for-method="TC10_createAccount">TC10_createAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateAccountTest" class="method navigator-link" hash-for-method="TC12_editView">TC12_editView</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateAccountTest" class="method navigator-link" hash-for-method="TC13_mergeAccounts">TC13_mergeAccounts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateAccountTest" class="method navigator-link" hash-for-method="TC14_accountReport">TC14_accountReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateOptyTest" class="method navigator-link" hash-for-method="TC15_OptyDropdown">TC15_OptyDropdown</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateOptyTest" class="method navigator-link" hash-for-method="TC16_createNewOpty">TC16_createNewOpty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateOptyTest" class="method navigator-link" hash-for-method="TC17_optyPipelineReport">TC17_optyPipelineReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateOptyTest" class="method navigator-link" hash-for-method="TC18_stuckOptyReport">TC18_stuckOptyReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateOptyTest" class="method navigator-link" hash-for-method="TC19_qtrlySummaryReport">TC19_qtrlySummaryReport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.SFDCLoginTest" class="method navigator-link" hash-for-method="TC1_LoginErrorMessage">TC1_LoginErrorMessage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.LeadsTest" class="method navigator-link" hash-for-method="TC20_goToLeadsTab">TC20_goToLeadsTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.LeadsTest" class="method navigator-link" hash-for-method="TC21_leadsViewDropdown">TC21_leadsViewDropdown</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.LeadsTest" class="method navigator-link" hash-for-method="TC23_todaysLeadsView">TC23_todaysLeadsView</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.LeadsTest" class="method navigator-link" hash-for-method="TC24_newLead">TC24_newLead</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC25_createNewContact">TC25_createNewContact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC26_createNewView">TC26_createNewView</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC27_recentlyCreated">TC27_recentlyCreated</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC28_myContacts">TC28_myContacts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC29_contactPage">TC29_contactPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC30_contactViewError">TC30_contactViewError</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC31_cancelContactView">TC31_cancelContactView</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.ContactsTest" class="method navigator-link" hash-for-method="TC32_saveAndNewContact">TC32_saveAndNewContact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.UserMenuTest" class="method navigator-link" hash-for-method="TC33_verifyLoggedInUser">TC33_verifyLoggedInUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.UserMenuTest" class="method navigator-link" hash-for-method="TC34_editLastName">TC34_editLastName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.RandomScenariosTest" class="method navigator-link" hash-for-method="TC36_blockEvent">TC36_blockEvent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.RandomScenariosTest" class="method navigator-link" hash-for-method="TC37_blockRecurringEvent">TC37_blockRecurringEvent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.SFDCLoginTest" class="method navigator-link" hash-for-method="TC4B_forgotPwdB">TC4B_forgotPwdB</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.SFDCLoginTest" class="method navigator-link" hash-for-method="TC4_forgotPwdA">TC4_forgotPwdA</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.UserMenuTest" class="method navigator-link" hash-for-method="TC5_userMenu">TC5_userMenu</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.UserMenuTest" class="method navigator-link" hash-for-method="TC9_logout">TC9_logout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SalesforceTestNG" title="com.training.tests.CreateAccountTest" class="method navigator-link" hash-for-method="TC_11createView">TC_11createView</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-SalesforceTestNG -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-SalesforceTestNG" class="panel SalesforceTestNG">
+          <div class="suite-SalesforceTestNG-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.training.tests.SFDCLoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC2_ValidLogin">
+                  </a> <!-- TC2_ValidLogin -->
+                  <span class="method-name">TC2_ValidLogin</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator &apos;By.id: userNavLabel&apos; (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+	at com.training.base.BasePage.explicitWait(BasePage.java:95)
+	at com.training.base.BasePage.validateDisplayedUserName(BasePage.java:79)
+	at com.training.tests.SFDCLoginTest.TC2_ValidLogin(SFDCLoginTest.java:49)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#userNavLabel&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;INSPIRON15&apos;, ip: &apos;192.168.1.205&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dkrde\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63839}, goog:processID: 28416, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4d1648cc989a81edbf1726a1095267bc
+*** Element info: {Using=id, value=userNavLabel}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementById(RemoteWebDriver.java:372)
+	at org.openqa.selenium.By$ById.findElement(By.java:188)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy8.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+	at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:670)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:666)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+	... 33 more
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC3_CheckWithRemMe">
+                  </a> <!-- TC3_CheckWithRemMe -->
+                  <span class="method-name">TC3_CheckWithRemMe</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator &apos;By.id: userNavLabel&apos; (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+	at com.training.base.BasePage.explicitWait(BasePage.java:95)
+	at com.training.base.BasePage.clickOnUserMenuDropdown(BasePage.java:70)
+	at com.training.tests.SFDCLoginTest.TC3_CheckWithRemMe(SFDCLoginTest.java:71)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#userNavLabel&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;INSPIRON15&apos;, ip: &apos;192.168.1.205&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dkrde\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63303}, goog:processID: 31888, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f04e2d5bc6fec294d224d68171c2e73
+*** Element info: {Using=id, value=userNavLabel}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementById(RemoteWebDriver.java:372)
+	at org.openqa.selenium.By$ById.findElement(By.java:188)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy8.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+	at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:670)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:666)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+	... 33 more
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-failed -->
+          <div class="suite-SalesforceTestNG-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.training.tests.UserMenuTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC6_myProfile">
+                  </a> <!-- TC6_myProfile -->
+                  <span class="method-name">TC6_myProfile</span>
+                  <div class="stack-trace">org.openqa.selenium.InvalidArgumentException: invalid argument: File not found : C:\Users\dkrde\eclipse-workspace-202609New\SalesforceTestNGFramework\src\test\resources\testfile.txt
+  (Session info: chrome=158.0.8127.108)
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;INSPIRON15&apos;, ip: &apos;192.168.1.205&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61199}, goog:processID: 30104, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c9ba66ed649ae502cd77f4271789798b
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:285)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:106)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy8.sendKeys(Unknown Source)
+	at com.training.base.BasePage.enterText(BasePage.java:86)
+	at com.training.pages.UserMenuPage.uploadFile(UserMenuPage.java:289)
+	at com.training.tests.UserMenuTest.TC6_myProfile(UserMenuTest.java:51)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 34 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC7_mySettings">
+                  </a> <!-- TC7_mySettings -->
+                  <span class="method-name">TC7_mySettings</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Cannot locate element with text: Reports
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;INSPIRON15&apos;, ip: &apos;192.168.1.205&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:147)
+	at com.training.pages.UserMenuPage.displayAndLayout(UserMenuPage.java:346)
+	at com.training.tests.UserMenuTest.TC7_mySettings(UserMenuTest.java:67)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC8_developersConsole">
+                  </a> <!-- TC8_developersConsole -->
+                  <span class="method-name">TC8_developersConsole</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator &apos;By.xpath: //span[text()=&apos;Progress&apos;]&apos; (tried for 10 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+	at com.training.base.BasePage.explicitWait(BasePage.java:95)
+	at com.training.pages.UserMenuPage.clickOnDevelopersConsole(UserMenuPage.java:417)
+	at com.training.tests.UserMenuTest.TC8_developersConsole(UserMenuTest.java:89)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[text()=&apos;Progress&apos;]&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;INSPIRON15&apos;, ip: &apos;192.168.1.205&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65505}, goog:processID: 23772, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 799acca7c3d27a360cdadd1e3f532a41
+*** Element info: {Using=xpath, value=//span[text()=&apos;Progress&apos;]}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy8.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+	at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:670)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:666)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+	... 33 more
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-failed -->
+          <div class="suite-SalesforceTestNG-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.training.tests.LeadsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC22_leadsDefaultView">
+                  </a> <!-- TC22_leadsDefaultView -->
+                  <span class="method-name">TC22_leadsDefaultView</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;link text&quot;,&quot;selector&quot;:&quot;Leads&quot;}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;INSPIRON15&apos;, ip: &apos;192.168.1.205&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53790}, goog:processID: 36116, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a5be211cbcc2f6ccf77981c4afcf7f96
+*** Element info: {Using=link text, value=Leads}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByLinkText(RemoteWebDriver.java:380)
+	at org.openqa.selenium.By$ByLinkText.findElement(By.java:220)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy8.click(Unknown Source)
+	at com.training.base.BasePage.buttonClick(BasePage.java:90)
+	at com.training.pages.LeadsPage.goToLeadsTab(LeadsPage.java:51)
+	at com.training.tests.LeadsTest.TC22_leadsDefaultView(LeadsTest.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-failed -->
+          <div class="suite-SalesforceTestNG-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.SFDCLoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC1_LoginErrorMessage">
+                  </a> <!-- TC1_LoginErrorMessage -->
+                  <span class="method-name">TC1_LoginErrorMessage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC4B_forgotPwdB">
+                  </a> <!-- TC4B_forgotPwdB -->
+                  <span class="method-name">TC4B_forgotPwdB</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC4_forgotPwdA">
+                  </a> <!-- TC4_forgotPwdA -->
+                  <span class="method-name">TC4_forgotPwdA</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-passed -->
+          <div class="suite-SalesforceTestNG-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.CreateAccountTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC10_createAccount">
+                  </a> <!-- TC10_createAccount -->
+                  <span class="method-name">TC10_createAccount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC12_editView">
+                  </a> <!-- TC12_editView -->
+                  <span class="method-name">TC12_editView</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC13_mergeAccounts">
+                  </a> <!-- TC13_mergeAccounts -->
+                  <span class="method-name">TC13_mergeAccounts</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC14_accountReport">
+                  </a> <!-- TC14_accountReport -->
+                  <span class="method-name">TC14_accountReport</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_11createView">
+                  </a> <!-- TC_11createView -->
+                  <span class="method-name">TC_11createView</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-passed -->
+          <div class="suite-SalesforceTestNG-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.ContactsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC25_createNewContact">
+                  </a> <!-- TC25_createNewContact -->
+                  <span class="method-name">TC25_createNewContact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC26_createNewView">
+                  </a> <!-- TC26_createNewView -->
+                  <span class="method-name">TC26_createNewView</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC27_recentlyCreated">
+                  </a> <!-- TC27_recentlyCreated -->
+                  <span class="method-name">TC27_recentlyCreated</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC28_myContacts">
+                  </a> <!-- TC28_myContacts -->
+                  <span class="method-name">TC28_myContacts</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC29_contactPage">
+                  </a> <!-- TC29_contactPage -->
+                  <span class="method-name">TC29_contactPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC30_contactViewError">
+                  </a> <!-- TC30_contactViewError -->
+                  <span class="method-name">TC30_contactViewError</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC31_cancelContactView">
+                  </a> <!-- TC31_cancelContactView -->
+                  <span class="method-name">TC31_cancelContactView</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC32_saveAndNewContact">
+                  </a> <!-- TC32_saveAndNewContact -->
+                  <span class="method-name">TC32_saveAndNewContact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-passed -->
+          <div class="suite-SalesforceTestNG-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.CreateOptyTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC15_OptyDropdown">
+                  </a> <!-- TC15_OptyDropdown -->
+                  <span class="method-name">TC15_OptyDropdown</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC16_createNewOpty">
+                  </a> <!-- TC16_createNewOpty -->
+                  <span class="method-name">TC16_createNewOpty</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC17_optyPipelineReport">
+                  </a> <!-- TC17_optyPipelineReport -->
+                  <span class="method-name">TC17_optyPipelineReport</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC18_stuckOptyReport">
+                  </a> <!-- TC18_stuckOptyReport -->
+                  <span class="method-name">TC18_stuckOptyReport</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC19_qtrlySummaryReport">
+                  </a> <!-- TC19_qtrlySummaryReport -->
+                  <span class="method-name">TC19_qtrlySummaryReport</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-passed -->
+          <div class="suite-SalesforceTestNG-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.UserMenuTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC33_verifyLoggedInUser">
+                  </a> <!-- TC33_verifyLoggedInUser -->
+                  <span class="method-name">TC33_verifyLoggedInUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC34_editLastName">
+                  </a> <!-- TC34_editLastName -->
+                  <span class="method-name">TC34_editLastName</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC5_userMenu">
+                  </a> <!-- TC5_userMenu -->
+                  <span class="method-name">TC5_userMenu</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC9_logout">
+                  </a> <!-- TC9_logout -->
+                  <span class="method-name">TC9_logout</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-passed -->
+          <div class="suite-SalesforceTestNG-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.RandomScenariosTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC36_blockEvent">
+                  </a> <!-- TC36_blockEvent -->
+                  <span class="method-name">TC36_blockEvent</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC37_blockRecurringEvent">
+                  </a> <!-- TC37_blockRecurringEvent -->
+                  <span class="method-name">TC37_blockRecurringEvent</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-passed -->
+          <div class="suite-SalesforceTestNG-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.LeadsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC20_goToLeadsTab">
+                  </a> <!-- TC20_goToLeadsTab -->
+                  <span class="method-name">TC20_goToLeadsTab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC21_leadsViewDropdown">
+                  </a> <!-- TC21_leadsViewDropdown -->
+                  <span class="method-name">TC21_leadsViewDropdown</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC23_todaysLeadsView">
+                  </a> <!-- TC23_todaysLeadsView -->
+                  <span class="method-name">TC23_todaysLeadsView</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC24_newLead">
+                  </a> <!-- TC24_newLead -->
+                  <span class="method-name">TC24_newLead</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SalesforceTestNG-class-passed -->
+        </div> <!-- panel SalesforceTestNG -->
+        <div panel-name="test-xml-SalesforceTestNG" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\dkrde\eclipse-workspace-202609New\SalesforceTestNGFramework\TestNG.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;SalesforceTestNG&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.testng.listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;DeepaTestset&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.training.tests.SFDCLoginTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.UserMenuTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.ContactsTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.CreateAccountTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.CreateOptyTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.LeadsTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.RandomScenariosTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- DeepaTestset --&gt;
+&lt;/suite&gt; &lt;!-- SalesforceTestNG --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-SalesforceTestNG" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for SalesforceTestNG</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">DeepaTestset (7 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-SalesforceTestNG" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for SalesforceTestNG</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">errorMsg</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC1_LoginErrorMessage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC3_CheckWithRemMe</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC4B_forgotPwdB</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC4_forgotPwdA</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">regression</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC10_createAccount</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC13_mergeAccounts</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC14_accountReport</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC15_OptyDropdown</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC16_createNewOpty</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC17_optyPipelineReport</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC18_stuckOptyReport</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC19_qtrlySummaryReport</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC21_leadsViewDropdown</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC22_leadsDefaultView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC23_todaysLeadsView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC24_newLead</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC25_createNewContact</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC26_createNewView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC27_recentlyCreated</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC28_myContacts</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC29_contactPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC2_ValidLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC30_contactViewError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC31_cancelContactView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC32_saveAndNewContact</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC33_verifyLoggedInUser</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC34_editLastName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC36_blockEvent</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC37_blockRecurringEvent</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC4B_forgotPwdB</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC5_userMenu</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC9_logout</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC_11createView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC10_createAccount</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC15_OptyDropdown</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC16_createNewOpty</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC20_goToLeadsTab</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC21_leadsViewDropdown</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC22_leadsDefaultView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC23_todaysLeadsView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC24_newLead</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC25_createNewContact</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC26_createNewView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC27_recentlyCreated</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC28_myContacts</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC29_contactPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC2_ValidLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC30_contactViewError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC31_cancelContactView</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC32_saveAndNewContact</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC33_verifyLoggedInUser</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC34_editLastName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC9_logout</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-SalesforceTestNG" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for SalesforceTestNG</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_SalesforceTestNG');
+function tableData_SalesforceTestNG() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(37);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'TC3_CheckWithRemMe')
+data.setCell(0, 2, 'com.training.tests.SFDCLoginTest')
+data.setCell(0, 3, 31632);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'TC2_ValidLogin')
+data.setCell(1, 2, 'com.training.tests.SFDCLoginTest')
+data.setCell(1, 3, 28482);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'TC6_myProfile')
+data.setCell(2, 2, 'com.training.tests.UserMenuTest')
+data.setCell(2, 3, 14711);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'TC13_mergeAccounts')
+data.setCell(3, 2, 'com.training.tests.CreateAccountTest')
+data.setCell(3, 3, 14110);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'TC8_developersConsole')
+data.setCell(4, 2, 'com.training.tests.UserMenuTest')
+data.setCell(4, 3, 11188);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'TC14_accountReport')
+data.setCell(5, 2, 'com.training.tests.CreateAccountTest')
+data.setCell(5, 3, 10627);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'TC34_editLastName')
+data.setCell(6, 2, 'com.training.tests.UserMenuTest')
+data.setCell(6, 3, 7478);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'TC37_blockRecurringEvent')
+data.setCell(7, 2, 'com.training.tests.RandomScenariosTest')
+data.setCell(7, 3, 7003);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'TC36_blockEvent')
+data.setCell(8, 2, 'com.training.tests.RandomScenariosTest')
+data.setCell(8, 3, 6624);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'TC24_newLead')
+data.setCell(9, 2, 'com.training.tests.LeadsTest')
+data.setCell(9, 3, 6565);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'TC16_createNewOpty')
+data.setCell(10, 2, 'com.training.tests.CreateOptyTest')
+data.setCell(10, 3, 6333);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'TC25_createNewContact')
+data.setCell(11, 2, 'com.training.tests.ContactsTest')
+data.setCell(11, 3, 6305);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'TC12_editView')
+data.setCell(12, 2, 'com.training.tests.CreateAccountTest')
+data.setCell(12, 3, 5825);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'TC32_saveAndNewContact')
+data.setCell(13, 2, 'com.training.tests.ContactsTest')
+data.setCell(13, 3, 5577);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'TC7_mySettings')
+data.setCell(14, 2, 'com.training.tests.UserMenuTest')
+data.setCell(14, 3, 4481);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'TC28_myContacts')
+data.setCell(15, 2, 'com.training.tests.ContactsTest')
+data.setCell(15, 3, 4205);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'TC26_createNewView')
+data.setCell(16, 2, 'com.training.tests.ContactsTest')
+data.setCell(16, 3, 4155);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'TC10_createAccount')
+data.setCell(17, 2, 'com.training.tests.CreateAccountTest')
+data.setCell(17, 3, 4068);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'TC15_OptyDropdown')
+data.setCell(18, 2, 'com.training.tests.CreateOptyTest')
+data.setCell(18, 3, 3937);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'TC33_verifyLoggedInUser')
+data.setCell(19, 2, 'com.training.tests.UserMenuTest')
+data.setCell(19, 3, 3443);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'TC_11createView')
+data.setCell(20, 2, 'com.training.tests.CreateAccountTest')
+data.setCell(20, 3, 3043);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'TC31_cancelContactView')
+data.setCell(21, 2, 'com.training.tests.ContactsTest')
+data.setCell(21, 3, 2738);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'TC1_LoginErrorMessage')
+data.setCell(22, 2, 'com.training.tests.SFDCLoginTest')
+data.setCell(22, 3, 2575);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'TC17_optyPipelineReport')
+data.setCell(23, 2, 'com.training.tests.CreateOptyTest')
+data.setCell(23, 3, 2398);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'TC29_contactPage')
+data.setCell(24, 2, 'com.training.tests.ContactsTest')
+data.setCell(24, 3, 2377);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'TC30_contactViewError')
+data.setCell(25, 2, 'com.training.tests.ContactsTest')
+data.setCell(25, 3, 2337);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'TC23_todaysLeadsView')
+data.setCell(26, 2, 'com.training.tests.LeadsTest')
+data.setCell(26, 3, 2048);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'TC5_userMenu')
+data.setCell(27, 2, 'com.training.tests.UserMenuTest')
+data.setCell(27, 3, 2047);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'TC4_forgotPwdA')
+data.setCell(28, 2, 'com.training.tests.SFDCLoginTest')
+data.setCell(28, 3, 1933);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'TC22_leadsDefaultView')
+data.setCell(29, 2, 'com.training.tests.LeadsTest')
+data.setCell(29, 3, 1874);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'TC4B_forgotPwdB')
+data.setCell(30, 2, 'com.training.tests.SFDCLoginTest')
+data.setCell(30, 3, 1845);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'TC19_qtrlySummaryReport')
+data.setCell(31, 2, 'com.training.tests.CreateOptyTest')
+data.setCell(31, 3, 1773);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'TC27_recentlyCreated')
+data.setCell(32, 2, 'com.training.tests.ContactsTest')
+data.setCell(32, 3, 1604);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'TC9_logout')
+data.setCell(33, 2, 'com.training.tests.UserMenuTest')
+data.setCell(33, 3, 1360);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'TC18_stuckOptyReport')
+data.setCell(34, 2, 'com.training.tests.CreateOptyTest')
+data.setCell(34, 3, 1313);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'TC21_leadsViewDropdown')
+data.setCell(35, 2, 'com.training.tests.LeadsTest')
+data.setCell(35, 3, 1055);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'TC20_goToLeadsTab')
+data.setCell(36, 2, 'com.training.tests.LeadsTest')
+data.setCell(36, 3, 537);
+window.suiteTableData['SalesforceTestNG']= { tableData: data, tableDiv: 'times-div-SalesforceTestNG'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 3 minutes</span>
+              <div id="times-div-SalesforceTestNG">
+              </div> <!-- times-div-SalesforceTestNG -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-SalesforceTestNG" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for SalesforceTestNG</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-SalesforceTestNG" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-SalesforceTestNG" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.SFDCLoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loadApplication</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC1_LoginErrorMessage</span>
+                <span class="method-start">3224 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">5882 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadApplication</span>
+                <span class="method-start">8272 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC2_ValidLogin</span>
+                <span class="method-start">10338 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">39062 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadApplication</span>
+                <span class="method-start">41367 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC3_CheckWithRemMe</span>
+                <span class="method-start">43599 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">75564 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadApplication</span>
+                <span class="method-start">77890 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC4B_forgotPwdB</span>
+                <span class="method-start">80678 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">82586 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadApplication</span>
+                <span class="method-start">84880 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC4_forgotPwdA</span>
+                <span class="method-start">88248 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">90274 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.UserMenuTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">92574 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC33_verifyLoggedInUser</span>
+                <span class="method-start">98534 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">102059 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">104423 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC34_editLastName</span>
+                <span class="method-start">110417 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">117992 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">120396 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC5_userMenu</span>
+                <span class="method-start">126150 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">128460 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">130765 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC6_myProfile</span>
+                <span class="method-start">136174 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">152006 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">154381 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC7_mySettings</span>
+                <span class="method-start">160752 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">165325 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">167650 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC8_developersConsole</span>
+                <span class="method-start">172930 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">184547 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">186918 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC9_logout</span>
+                <span class="method-start">191964 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">193387 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.ContactsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">195791 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC25_createNewContact</span>
+                <span class="method-start">201119 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">207529 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">209878 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC26_createNewView</span>
+                <span class="method-start">216453 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">220909 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">223239 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC27_recentlyCreated</span>
+                <span class="method-start">228678 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">230855 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">233266 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC28_myContacts</span>
+                <span class="method-start">238203 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">243415 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">245792 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC29_contactPage</span>
+                <span class="method-start">251123 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">253582 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">255948 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC30_contactViewError</span>
+                <span class="method-start">262304 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">264844 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">267225 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC31_cancelContactView</span>
+                <span class="method-start">272544 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">275525 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">277924 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC32_saveAndNewContact</span>
+                <span class="method-start">282727 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">288383 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.CreateAccountTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">290753 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC10_createAccount</span>
+                <span class="method-start">295604 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">301125 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">303482 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC12_editView</span>
+                <span class="method-start">309742 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">316270 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">318673 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC13_mergeAccounts</span>
+                <span class="method-start">324659 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">338854 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">341235 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC14_accountReport</span>
+                <span class="method-start">347764 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">358576 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">360910 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_11createView</span>
+                <span class="method-start">367090 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">370985 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.CreateOptyTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">373334 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC15_OptyDropdown</span>
+                <span class="method-start">376242 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">380289 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">382624 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC16_createNewOpty</span>
+                <span class="method-start">387744 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">394163 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">396534 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC17_optyPipelineReport</span>
+                <span class="method-start">402386 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">404939 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">407313 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC18_stuckOptyReport</span>
+                <span class="method-start">412293 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">413696 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">416131 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC19_qtrlySummaryReport</span>
+                <span class="method-start">420753 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">422601 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.LeadsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication(public void com.training.tests.LeadsTest.TC20_goToLeadsTab())</span>
+                <span class="method-start">424975 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC20_goToLeadsTab</span>
+                <span class="method-start">430231 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">430843 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication(public void com.training.tests.LeadsTest.TC21_leadsViewDropdown())</span>
+                <span class="method-start">433168 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC21_leadsViewDropdown</span>
+                <span class="method-start">439014 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">440153 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication(public void com.training.tests.LeadsTest.TC22_leadsDefaultView())</span>
+                <span class="method-start">442519 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC22_leadsDefaultView</span>
+                <span class="method-start">444846 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">447611 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication(public void com.training.tests.LeadsTest.TC23_todaysLeadsView())</span>
+                <span class="method-start">449975 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC23_todaysLeadsView</span>
+                <span class="method-start">455750 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">458300 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication(public void com.training.tests.LeadsTest.TC24_newLead())</span>
+                <span class="method-start">460714 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC24_newLead</span>
+                <span class="method-start">466028 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">473764 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.RandomScenariosTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">476176 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC36_blockEvent</span>
+                <span class="method-start">482776 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">489575 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">loadAndLoginApplication</span>
+                <span class="method-start">491960 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC37_blockRecurringEvent</span>
+                <span class="method-start">497206 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">504292 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

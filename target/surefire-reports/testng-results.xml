@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="37" passed="31" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-10T13:57:35 EST" name="SalesforceTestNG" finished-at="2026-12-10T14:06:02 EST" duration-ms="506652">
+    <groups>
+      <group name="regression">
+        <method signature="ContactsTest.TC25_createNewContact()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC25_createNewContact" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC26_createNewView()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC26_createNewView" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC27_recentlyCreated()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC27_recentlyCreated" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC28_myContacts()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC28_myContacts" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC29_contactPage()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC29_contactPage" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC30_contactViewError()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC30_contactViewError" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC31_cancelContactView()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC31_cancelContactView" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC32_saveAndNewContact()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC32_saveAndNewContact" class="com.training.tests.ContactsTest"/>
+        <method signature="CreateAccountTest.TC10_createAccount()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" name="TC10_createAccount" class="com.training.tests.CreateAccountTest"/>
+        <method signature="CreateAccountTest.TC13_mergeAccounts()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" name="TC13_mergeAccounts" class="com.training.tests.CreateAccountTest"/>
+        <method signature="CreateAccountTest.TC14_accountReport()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" name="TC14_accountReport" class="com.training.tests.CreateAccountTest"/>
+        <method signature="CreateAccountTest.TC_11createView()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" name="TC_11createView" class="com.training.tests.CreateAccountTest"/>
+        <method signature="CreateOptyTest.TC15_OptyDropdown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" name="TC15_OptyDropdown" class="com.training.tests.CreateOptyTest"/>
+        <method signature="CreateOptyTest.TC16_createNewOpty()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" name="TC16_createNewOpty" class="com.training.tests.CreateOptyTest"/>
+        <method signature="CreateOptyTest.TC17_optyPipelineReport()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" name="TC17_optyPipelineReport" class="com.training.tests.CreateOptyTest"/>
+        <method signature="CreateOptyTest.TC18_stuckOptyReport()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" name="TC18_stuckOptyReport" class="com.training.tests.CreateOptyTest"/>
+        <method signature="CreateOptyTest.TC19_qtrlySummaryReport()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" name="TC19_qtrlySummaryReport" class="com.training.tests.CreateOptyTest"/>
+        <method signature="LeadsTest.TC21_leadsViewDropdown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC21_leadsViewDropdown" class="com.training.tests.LeadsTest"/>
+        <method signature="LeadsTest.TC22_leadsDefaultView()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC22_leadsDefaultView" class="com.training.tests.LeadsTest"/>
+        <method signature="LeadsTest.TC23_todaysLeadsView()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC23_todaysLeadsView" class="com.training.tests.LeadsTest"/>
+        <method signature="LeadsTest.TC24_newLead()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC24_newLead" class="com.training.tests.LeadsTest"/>
+        <method signature="RandomScenariosTest.TC36_blockEvent()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" name="TC36_blockEvent" class="com.training.tests.RandomScenariosTest"/>
+        <method signature="RandomScenariosTest.TC37_blockRecurringEvent()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" name="TC37_blockRecurringEvent" class="com.training.tests.RandomScenariosTest"/>
+        <method signature="SFDCLoginTest.TC2_ValidLogin()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" name="TC2_ValidLogin" class="com.training.tests.SFDCLoginTest"/>
+        <method signature="SFDCLoginTest.TC4B_forgotPwdB()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" name="TC4B_forgotPwdB" class="com.training.tests.SFDCLoginTest"/>
+        <method signature="UserMenuTest.TC33_verifyLoggedInUser()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" name="TC33_verifyLoggedInUser" class="com.training.tests.UserMenuTest"/>
+        <method signature="UserMenuTest.TC34_editLastName()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" name="TC34_editLastName" class="com.training.tests.UserMenuTest"/>
+        <method signature="UserMenuTest.TC5_userMenu()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" name="TC5_userMenu" class="com.training.tests.UserMenuTest"/>
+        <method signature="UserMenuTest.TC9_logout()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" name="TC9_logout" class="com.training.tests.UserMenuTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="ContactsTest.TC25_createNewContact()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC25_createNewContact" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC26_createNewView()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC26_createNewView" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC27_recentlyCreated()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC27_recentlyCreated" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC28_myContacts()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC28_myContacts" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC29_contactPage()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC29_contactPage" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC30_contactViewError()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC30_contactViewError" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC31_cancelContactView()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC31_cancelContactView" class="com.training.tests.ContactsTest"/>
+        <method signature="ContactsTest.TC32_saveAndNewContact()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" name="TC32_saveAndNewContact" class="com.training.tests.ContactsTest"/>
+        <method signature="CreateAccountTest.TC10_createAccount()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" name="TC10_createAccount" class="com.training.tests.CreateAccountTest"/>
+        <method signature="CreateOptyTest.TC15_OptyDropdown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" name="TC15_OptyDropdown" class="com.training.tests.CreateOptyTest"/>
+        <method signature="CreateOptyTest.TC16_createNewOpty()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" name="TC16_createNewOpty" class="com.training.tests.CreateOptyTest"/>
+        <method signature="LeadsTest.TC20_goToLeadsTab()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC20_goToLeadsTab" class="com.training.tests.LeadsTest"/>
+        <method signature="LeadsTest.TC21_leadsViewDropdown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC21_leadsViewDropdown" class="com.training.tests.LeadsTest"/>
+        <method signature="LeadsTest.TC22_leadsDefaultView()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC22_leadsDefaultView" class="com.training.tests.LeadsTest"/>
+        <method signature="LeadsTest.TC23_todaysLeadsView()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC23_todaysLeadsView" class="com.training.tests.LeadsTest"/>
+        <method signature="LeadsTest.TC24_newLead()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" name="TC24_newLead" class="com.training.tests.LeadsTest"/>
+        <method signature="SFDCLoginTest.TC2_ValidLogin()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" name="TC2_ValidLogin" class="com.training.tests.SFDCLoginTest"/>
+        <method signature="UserMenuTest.TC33_verifyLoggedInUser()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" name="TC33_verifyLoggedInUser" class="com.training.tests.UserMenuTest"/>
+        <method signature="UserMenuTest.TC34_editLastName()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" name="TC34_editLastName" class="com.training.tests.UserMenuTest"/>
+        <method signature="UserMenuTest.TC9_logout()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" name="TC9_logout" class="com.training.tests.UserMenuTest"/>
+      </group> <!-- smoke -->
+      <group name="errorMsg">
+        <method signature="SFDCLoginTest.TC1_LoginErrorMessage()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" name="TC1_LoginErrorMessage" class="com.training.tests.SFDCLoginTest"/>
+        <method signature="SFDCLoginTest.TC3_CheckWithRemMe()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" name="TC3_CheckWithRemMe" class="com.training.tests.SFDCLoginTest"/>
+        <method signature="SFDCLoginTest.TC4B_forgotPwdB()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" name="TC4B_forgotPwdB" class="com.training.tests.SFDCLoginTest"/>
+        <method signature="SFDCLoginTest.TC4_forgotPwdA()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" name="TC4_forgotPwdA" class="com.training.tests.SFDCLoginTest"/>
+      </group> <!-- errorMsg -->
+    </groups>
+    <test started-at="2026-12-10T13:57:35 EST" name="DeepaTestset" finished-at="2026-12-10T14:06:02 EST" duration-ms="506652">
+      <class name="com.training.tests.ContactsTest">
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:00:51 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:00:56 EST" duration-ms="5328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC25_createNewContact()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:00:56 EST" name="TC25_createNewContact" finished-at="2026-12-10T14:01:03 EST" duration-ms="6305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC25_createNewContact -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:03 EST" name="teardown" finished-at="2026-12-10T14:01:05 EST" duration-ms="2348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:05 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:01:12 EST" duration-ms="6575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC26_createNewView()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:12 EST" name="TC26_createNewView" finished-at="2026-12-10T14:01:16 EST" duration-ms="4155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC26_createNewView -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:16 EST" name="teardown" finished-at="2026-12-10T14:01:18 EST" duration-ms="2329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:18 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:01:24 EST" duration-ms="5439" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC27_recentlyCreated()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:24 EST" name="TC27_recentlyCreated" finished-at="2026-12-10T14:01:26 EST" duration-ms="1604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC27_recentlyCreated -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:26 EST" name="teardown" finished-at="2026-12-10T14:01:29 EST" duration-ms="2411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:29 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:01:33 EST" duration-ms="4937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC28_myContacts()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:33 EST" name="TC28_myContacts" finished-at="2026-12-10T14:01:38 EST" duration-ms="4205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC28_myContacts -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:39 EST" name="teardown" finished-at="2026-12-10T14:01:41 EST" duration-ms="2376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:41 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:01:46 EST" duration-ms="5330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC29_contactPage()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:46 EST" name="TC29_contactPage" finished-at="2026-12-10T14:01:49 EST" duration-ms="2377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC29_contactPage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:49 EST" name="teardown" finished-at="2026-12-10T14:01:51 EST" duration-ms="2365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:51 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:01:58 EST" duration-ms="6356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC30_contactViewError()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:01:58 EST" name="TC30_contactViewError" finished-at="2026-12-10T14:02:00 EST" duration-ms="2337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC30_contactViewError -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:02:00 EST" name="teardown" finished-at="2026-12-10T14:02:02 EST" duration-ms="2380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:02:02 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:02:08 EST" duration-ms="5319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC31_cancelContactView()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:02:08 EST" name="TC31_cancelContactView" finished-at="2026-12-10T14:02:11 EST" duration-ms="2738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC31_cancelContactView -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:02:11 EST" name="teardown" finished-at="2026-12-10T14:02:13 EST" duration-ms="2399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:02:13 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:02:18 EST" duration-ms="4803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC32_saveAndNewContact()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:02:18 EST" name="TC32_saveAndNewContact" finished-at="2026-12-10T14:02:24 EST" duration-ms="5577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC32_saveAndNewContact -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.ContactsTest@76ed1b7c]" started-at="2026-12-10T14:02:24 EST" name="teardown" finished-at="2026-12-10T14:02:26 EST" duration-ms="2369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.training.tests.ContactsTest -->
+      <class name="com.training.tests.RandomScenariosTest">
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" started-at="2026-12-10T14:05:31 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:05:38 EST" duration-ms="6600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC36_blockEvent()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" started-at="2026-12-10T14:05:38 EST" name="TC36_blockEvent" finished-at="2026-12-10T14:05:45 EST" duration-ms="6624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC36_blockEvent -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" started-at="2026-12-10T14:05:45 EST" name="teardown" finished-at="2026-12-10T14:05:47 EST" duration-ms="2385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" started-at="2026-12-10T14:05:47 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:05:52 EST" duration-ms="5246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC37_blockRecurringEvent()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" started-at="2026-12-10T14:05:52 EST" name="TC37_blockRecurringEvent" finished-at="2026-12-10T14:05:59 EST" duration-ms="7003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC37_blockRecurringEvent -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.RandomScenariosTest@7c1e2a9e]" started-at="2026-12-10T14:06:00 EST" name="teardown" finished-at="2026-12-10T14:06:02 EST" duration-ms="2319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.training.tests.RandomScenariosTest -->
+      <class name="com.training.tests.SFDCLoginTest">
+        <test-method is-config="true" signature="loadApplication()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:57:35 EST" name="loadApplication" finished-at="2026-12-10T13:57:38 EST" duration-ms="3223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadApplication -->
+        <test-method signature="TC1_LoginErrorMessage()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:57:38 EST" name="TC1_LoginErrorMessage" finished-at="2026-12-10T13:57:41 EST" duration-ms="2575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC1_LoginErrorMessage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:57:41 EST" name="teardown" finished-at="2026-12-10T13:57:44 EST" duration-ms="2387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadApplication()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:57:44 EST" name="loadApplication" finished-at="2026-12-10T13:57:46 EST" duration-ms="2066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadApplication -->
+        <test-method signature="TC2_ValidLogin()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:57:46 EST" name="TC2_ValidLogin" finished-at="2026-12-10T13:58:14 EST" duration-ms="28482" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.id: userNavLabel' (tried for 10 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.id: userNavLabel' (tried for 10 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at com.training.base.BasePage.explicitWait(BasePage.java:95)
+at com.training.base.BasePage.validateDisplayedUserName(BasePage.java:79)
+at com.training.tests.SFDCLoginTest.TC2_ValidLogin(SFDCLoginTest.java:49)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#userNavLabel"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dkrde\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63839}, goog:processID: 28416, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4d1648cc989a81edbf1726a1095267bc
+*** Element info: {Using=id, value=userNavLabel}
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementById(RemoteWebDriver.java:372)
+at org.openqa.selenium.By$ById.findElement(By.java:188)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy8.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:670)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:666)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 33 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC2_ValidLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:58:14 EST" name="teardown" finished-at="2026-12-10T13:58:17 EST" duration-ms="2304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadApplication()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:58:17 EST" name="loadApplication" finished-at="2026-12-10T13:58:19 EST" duration-ms="2232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadApplication -->
+        <test-method signature="TC3_CheckWithRemMe()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:58:19 EST" name="TC3_CheckWithRemMe" finished-at="2026-12-10T13:58:50 EST" duration-ms="31632" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.id: userNavLabel' (tried for 10 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.id: userNavLabel' (tried for 10 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at com.training.base.BasePage.explicitWait(BasePage.java:95)
+at com.training.base.BasePage.clickOnUserMenuDropdown(BasePage.java:70)
+at com.training.tests.SFDCLoginTest.TC3_CheckWithRemMe(SFDCLoginTest.java:71)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#userNavLabel"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\dkrde\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63303}, goog:processID: 31888, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f04e2d5bc6fec294d224d68171c2e73
+*** Element info: {Using=id, value=userNavLabel}
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementById(RemoteWebDriver.java:372)
+at org.openqa.selenium.By$ById.findElement(By.java:188)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy8.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:670)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:666)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 33 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC3_CheckWithRemMe -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:58:51 EST" name="teardown" finished-at="2026-12-10T13:58:53 EST" duration-ms="2325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadApplication()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:58:53 EST" name="loadApplication" finished-at="2026-12-10T13:58:56 EST" duration-ms="2787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadApplication -->
+        <test-method signature="TC4B_forgotPwdB()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:58:56 EST" name="TC4B_forgotPwdB" finished-at="2026-12-10T13:58:58 EST" duration-ms="1845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC4B_forgotPwdB -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:58:58 EST" name="teardown" finished-at="2026-12-10T13:59:00 EST" duration-ms="2293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadApplication()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:59:00 EST" name="loadApplication" finished-at="2026-12-10T13:59:03 EST" duration-ms="3368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadApplication -->
+        <test-method signature="TC4_forgotPwdA()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:59:03 EST" name="TC4_forgotPwdA" finished-at="2026-12-10T13:59:05 EST" duration-ms="1933" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC4_forgotPwdA -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.SFDCLoginTest@49e5f737]" started-at="2026-12-10T13:59:06 EST" name="teardown" finished-at="2026-12-10T13:59:08 EST" duration-ms="2298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.training.tests.SFDCLoginTest -->
+      <class name="com.training.tests.CreateAccountTest">
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:02:26 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:02:31 EST" duration-ms="4851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC10_createAccount()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:02:31 EST" name="TC10_createAccount" finished-at="2026-12-10T14:02:35 EST" duration-ms="4068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC10_createAccount -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:02:36 EST" name="teardown" finished-at="2026-12-10T14:02:39 EST" duration-ms="2356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:02:39 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:02:45 EST" duration-ms="6260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC12_editView()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:02:45 EST" name="TC12_editView" finished-at="2026-12-10T14:02:51 EST" duration-ms="5825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC12_editView -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:02:52 EST" name="teardown" finished-at="2026-12-10T14:02:54 EST" duration-ms="2402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:02:54 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:03:00 EST" duration-ms="5986" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC13_mergeAccounts()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:00 EST" name="TC13_mergeAccounts" finished-at="2026-12-10T14:03:14 EST" duration-ms="14110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC13_mergeAccounts -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:14 EST" name="teardown" finished-at="2026-12-10T14:03:16 EST" duration-ms="2381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:16 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:03:23 EST" duration-ms="6529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC14_accountReport()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:23 EST" name="TC14_accountReport" finished-at="2026-12-10T14:03:34 EST" duration-ms="10627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC14_accountReport -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:34 EST" name="teardown" finished-at="2026-12-10T14:03:36 EST" duration-ms="2334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:36 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:03:42 EST" duration-ms="6180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC_11createView()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:42 EST" name="TC_11createView" finished-at="2026-12-10T14:03:45 EST" duration-ms="3043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_11createView -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateAccountTest@11fc564b]" started-at="2026-12-10T14:03:46 EST" name="teardown" finished-at="2026-12-10T14:03:49 EST" duration-ms="2349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.training.tests.CreateAccountTest -->
+      <class name="com.training.tests.CreateOptyTest">
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:03:49 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:03:51 EST" duration-ms="2908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC15_OptyDropdown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:03:51 EST" name="TC15_OptyDropdown" finished-at="2026-12-10T14:03:55 EST" duration-ms="3937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_OptyDropdown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:03:56 EST" name="teardown" finished-at="2026-12-10T14:03:58 EST" duration-ms="2335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:03:58 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:04:03 EST" duration-ms="5120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC16_createNewOpty()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:03 EST" name="TC16_createNewOpty" finished-at="2026-12-10T14:04:09 EST" duration-ms="6333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC16_createNewOpty -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:09 EST" name="teardown" finished-at="2026-12-10T14:04:12 EST" duration-ms="2370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:12 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:04:18 EST" duration-ms="5852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC17_optyPipelineReport()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:18 EST" name="TC17_optyPipelineReport" finished-at="2026-12-10T14:04:20 EST" duration-ms="2398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC17_optyPipelineReport -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:20 EST" name="teardown" finished-at="2026-12-10T14:04:23 EST" duration-ms="2374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:23 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:04:28 EST" duration-ms="4980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC18_stuckOptyReport()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:28 EST" name="TC18_stuckOptyReport" finished-at="2026-12-10T14:04:29 EST" duration-ms="1313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC18_stuckOptyReport -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:29 EST" name="teardown" finished-at="2026-12-10T14:04:31 EST" duration-ms="2434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:31 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:04:36 EST" duration-ms="4622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC19_qtrlySummaryReport()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:36 EST" name="TC19_qtrlySummaryReport" finished-at="2026-12-10T14:04:38 EST" duration-ms="1773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC19_qtrlySummaryReport -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.CreateOptyTest@394a2528]" started-at="2026-12-10T14:04:38 EST" name="teardown" finished-at="2026-12-10T14:04:40 EST" duration-ms="2374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.training.tests.CreateOptyTest -->
+      <class name="com.training.tests.LeadsTest">
+        <test-method is-config="true" signature="loadAndLoginApplication(java.lang.reflect.Method)[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:04:40 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:04:45 EST" duration-ms="5256" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.training.tests.LeadsTest.TC20_goToLeadsTab()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC20_goToLeadsTab()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:04:45 EST" name="TC20_goToLeadsTab" finished-at="2026-12-10T14:04:46 EST" duration-ms="537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC20_goToLeadsTab -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:04:46 EST" name="teardown" finished-at="2026-12-10T14:04:48 EST" duration-ms="2325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication(java.lang.reflect.Method)[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:04:48 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:04:54 EST" duration-ms="5846" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.training.tests.LeadsTest.TC21_leadsViewDropdown()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC21_leadsViewDropdown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:04:54 EST" name="TC21_leadsViewDropdown" finished-at="2026-12-10T14:04:55 EST" duration-ms="1055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC21_leadsViewDropdown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:04:55 EST" name="teardown" finished-at="2026-12-10T14:04:58 EST" duration-ms="2366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication(java.lang.reflect.Method)[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:04:58 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:05:00 EST" duration-ms="2326" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.training.tests.LeadsTest.TC22_leadsDefaultView()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC22_leadsDefaultView()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:00 EST" name="TC22_leadsDefaultView" finished-at="2026-12-10T14:05:02 EST" duration-ms="1874" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"link text","selector":"Leads"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53790}, goog:processID: 36116, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a5be211cbcc2f6ccf77981c4afcf7f96
+*** Element info: {Using=link text, value=Leads}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"link text","selector":"Leads"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53790}, goog:processID: 36116, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a5be211cbcc2f6ccf77981c4afcf7f96
+*** Element info: {Using=link text, value=Leads}
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementByLinkText(RemoteWebDriver.java:380)
+at org.openqa.selenium.By$ByLinkText.findElement(By.java:220)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy8.click(Unknown Source)
+at com.training.base.BasePage.buttonClick(BasePage.java:90)
+at com.training.pages.LeadsPage.goToLeadsTab(LeadsPage.java:51)
+at com.training.tests.LeadsTest.TC22_leadsDefaultView(LeadsTest.java:45)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC22_leadsDefaultView -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:03 EST" name="teardown" finished-at="2026-12-10T14:05:05 EST" duration-ms="2364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication(java.lang.reflect.Method)[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:05 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:05:11 EST" duration-ms="5775" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.training.tests.LeadsTest.TC23_todaysLeadsView()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC23_todaysLeadsView()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:11 EST" name="TC23_todaysLeadsView" finished-at="2026-12-10T14:05:13 EST" duration-ms="2048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC23_todaysLeadsView -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:14 EST" name="teardown" finished-at="2026-12-10T14:05:16 EST" duration-ms="2414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication(java.lang.reflect.Method)[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:16 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:05:21 EST" duration-ms="5314" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.training.tests.LeadsTest.TC24_newLead()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC24_newLead()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:21 EST" name="TC24_newLead" finished-at="2026-12-10T14:05:28 EST" duration-ms="6565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC24_newLead -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.LeadsTest@6236eb5f]" started-at="2026-12-10T14:05:29 EST" name="teardown" finished-at="2026-12-10T14:05:31 EST" duration-ms="2411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.training.tests.LeadsTest -->
+      <class name="com.training.tests.UserMenuTest">
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:08 EST" name="loadAndLoginApplication" finished-at="2026-12-10T13:59:14 EST" duration-ms="5960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC33_verifyLoggedInUser()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:14 EST" name="TC33_verifyLoggedInUser" finished-at="2026-12-10T13:59:17 EST" duration-ms="3443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC33_verifyLoggedInUser -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:17 EST" name="teardown" finished-at="2026-12-10T13:59:20 EST" duration-ms="2364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:20 EST" name="loadAndLoginApplication" finished-at="2026-12-10T13:59:26 EST" duration-ms="5993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC34_editLastName()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:26 EST" name="TC34_editLastName" finished-at="2026-12-10T13:59:33 EST" duration-ms="7478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC34_editLastName -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:33 EST" name="teardown" finished-at="2026-12-10T13:59:36 EST" duration-ms="2403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:36 EST" name="loadAndLoginApplication" finished-at="2026-12-10T13:59:41 EST" duration-ms="5754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC5_userMenu()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:41 EST" name="TC5_userMenu" finished-at="2026-12-10T13:59:43 EST" duration-ms="2047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC5_userMenu -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:44 EST" name="teardown" finished-at="2026-12-10T13:59:46 EST" duration-ms="2305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:46 EST" name="loadAndLoginApplication" finished-at="2026-12-10T13:59:51 EST" duration-ms="5409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC6_myProfile()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T13:59:51 EST" name="TC6_myProfile" finished-at="2026-12-10T14:00:06 EST" duration-ms="14711" status="FAIL">
+          <exception class="org.openqa.selenium.InvalidArgumentException">
+            <message>
+              <![CDATA[invalid argument: File not found : C:\Users\dkrde\eclipse-workspace-202609New\SalesforceTestNGFramework\src\test\resources\testfile.txt
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61199}, goog:processID: 30104, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c9ba66ed649ae502cd77f4271789798b]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidArgumentException: invalid argument: File not found : C:\Users\dkrde\eclipse-workspace-202609New\SalesforceTestNGFramework\src\test\resources\testfile.txt
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61199}, goog:processID: 30104, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c9ba66ed649ae502cd77f4271789798b
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:285)
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:106)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy8.sendKeys(Unknown Source)
+at com.training.base.BasePage.enterText(BasePage.java:86)
+at com.training.pages.UserMenuPage.uploadFile(UserMenuPage.java:289)
+at com.training.tests.UserMenuTest.TC6_myProfile(UserMenuTest.java:51)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidArgumentException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC6_myProfile -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:07 EST" name="teardown" finished-at="2026-12-10T14:00:10 EST" duration-ms="2375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:10 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:00:16 EST" duration-ms="6371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC7_mySettings()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:16 EST" name="TC7_mySettings" finished-at="2026-12-10T14:00:20 EST" duration-ms="4481" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate element with text: Reports
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate element with text: Reports
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:147)
+at com.training.pages.UserMenuPage.displayAndLayout(UserMenuPage.java:346)
+at com.training.tests.UserMenuTest.TC7_mySettings(UserMenuTest.java:67)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC7_mySettings -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:21 EST" name="teardown" finished-at="2026-12-10T14:00:23 EST" duration-ms="2325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:23 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:00:28 EST" duration-ms="5279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC8_developersConsole()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:28 EST" name="TC8_developersConsole" finished-at="2026-12-10T14:00:39 EST" duration-ms="11188" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //span[text()='Progress']' (tried for 10 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //span[text()='Progress']' (tried for 10 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at com.training.base.BasePage.explicitWait(BasePage.java:95)
+at com.training.pages.UserMenuPage.clickOnDevelopersConsole(UserMenuPage.java:417)
+at com.training.tests.UserMenuTest.TC8_developersConsole(UserMenuTest.java:89)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Progress']"}
+  (Session info: chrome=158.0.8127.108)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'INSPIRON15', ip: '192.168.1.205', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\SeleniumChromeProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65505}, goog:processID: 23772, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 799acca7c3d27a360cdadd1e3f532a41
+*** Element info: {Using=xpath, value=//span[text()='Progress']}
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy8.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:670)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:666)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 33 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC8_developersConsole -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:40 EST" name="teardown" finished-at="2026-12-10T14:00:42 EST" duration-ms="2371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="loadAndLoginApplication()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:42 EST" name="loadAndLoginApplication" finished-at="2026-12-10T14:00:47 EST" duration-ms="5046" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadAndLoginApplication -->
+        <test-method signature="TC9_logout()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:47 EST" name="TC9_logout" finished-at="2026-12-10T14:00:49 EST" duration-ms="1360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC9_logout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.training.tests.UserMenuTest@68567e20]" started-at="2026-12-10T14:00:49 EST" name="teardown" finished-at="2026-12-10T14:00:51 EST" duration-ms="2403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.training.tests.UserMenuTest -->
+    </test> <!-- DeepaTestset -->
+  </suite> <!-- SalesforceTestNG -->
+</testng-results>

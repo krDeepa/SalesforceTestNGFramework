@@ -54,7 +54,7 @@ public class BaseTest {
 		basePage.enterPassword(pwd);
 		//basePage.checkRememberMe();
 		basePage.clickLoginButton();		
-		basePage.waitTillPageLoads(4);
+		basePage.waitTillPageLoads(8);
 		//return driver;		
 	}	
 	
